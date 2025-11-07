@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "eMIR.Backend.Database", "eMIR.Backend.Database\eMIR.Backend.Database.csproj", "{336745D5-9226-4D1A-9C0C-58FDDE6D98F3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "eMIR.Backend", "eMIR.Backend\eMIR.Backend.csproj", "{A8752556-1029-48A0-A32B-4071C56C54DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{336745D5-9226-4D1A-9C0C-58FDDE6D98F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{336745D5-9226-4D1A-9C0C-58FDDE6D98F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{336745D5-9226-4D1A-9C0C-58FDDE6D98F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{336745D5-9226-4D1A-9C0C-58FDDE6D98F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8752556-1029-48A0-A32B-4071C56C54DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8752556-1029-48A0-A32B-4071C56C54DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8752556-1029-48A0-A32B-4071C56C54DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8752556-1029-48A0-A32B-4071C56C54DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0AC00D3E-6EF7-45EF-9D34-5D712B64505C}
+	EndGlobalSection
+EndGlobal
